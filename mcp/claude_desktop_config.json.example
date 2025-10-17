@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "user-management": {
+      "command": "/Users/didi/CodeBase/GithubCode/MCP_who_am_i/mcp/mcp-server",
+      "args": [
+        "-mode",
+        "stdio"
+      ],
+      "env": {
+        "BIZ_URL": "http://localhost:8080"
+      }
+    }
+  }
+}
+

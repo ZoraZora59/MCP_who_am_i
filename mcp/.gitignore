@@ -1,0 +1,21 @@
+# 编译的二进制文件
+mcp-server
+
+# Go测试文件
+*.test
+*.out
+
+# 依赖目录
+vendor/
+
+# IDE文件
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS文件
+.DS_Store
+Thumbs.db
+
